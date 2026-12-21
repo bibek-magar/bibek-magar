@@ -3,7 +3,22 @@
 
 
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/basnetsoyuj/basnetsoyuj/master/assets/images/wave.gif" width="30px" height="30px"/>, I'm Bibek Magar</h1>
-<h3 align="center">Software Developer</h3>
+<h3 align="center">Full-stack developer · Go, TypeScript, React, Flutter · Bhaktapur, Nepal</h3>
+
+<p align="center">
+7+ years building production web, mobile and desktop products for Japanese companies, remote since 2020.
+</p>
+
+### What I'm working on
+
+- **CamTabi** (live on the App Store) — sole backend engineer since Dec 2024, 1,000+ commits to its **Go/Gin** API: trips, itineraries, social feed, badges, search, notifications and subscriptions. Ginkgo tests, Atlas migrations, App Store and Google Play receipt validation, a GCP Pub/Sub consumer, and AI trip planning on the Gemini API.
+- **LinkVoice Desktop** — cross-platform survey client in **Go and Wails** for Windows and macOS: DMG and NSIS installers, auto-launch on boot, single-instance locking, and native attention behaviour on both platforms.
+- **[Altura](https://altura.pencilme.app)** — AR mountain finder that names peaks on the horizon through your camera. Built and shipped solo, live on Google Play.
+- **[Pencil Me](https://pencilme.app)** — booking app for service businesses. Also solo.
+
+Before that: technical lead on a data platform filtering millions of records, and 500+ pull requests reviewed across web, mobile and API codebases.
+
+📄 [Résumé](https://bibekalemagar.com.np/BibekMagar.pdf) · 🌐 [bibekalemagar.com.np](https://bibekalemagar.com.np)
 
 <!-- 
 

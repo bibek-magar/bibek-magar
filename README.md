@@ -11,7 +11,7 @@
 
 ### What I'm working on
 
-- **CamTabi** (live on the App Store) — sole backend engineer since Dec 2024, 1,000+ commits to its **Go/Gin** API: trips, itineraries, social feed, badges, search, notifications and subscriptions. Ginkgo tests, Atlas migrations, App Store and Google Play receipt validation, a GCP Pub/Sub consumer, and AI trip planning on the Gemini API.
+- **CamTabi** (live on the App Store) — I own the backend, and have since Dec 2024. Its **Go/Gin** API covers trips, itineraries, social feed, badges, search, notifications and subscriptions. Ginkgo tests, Atlas migrations, App Store and Google Play receipt validation, a GCP Pub/Sub consumer, and AI trip planning on the Gemini API.
 - **LinkVoice Desktop** — cross-platform survey client in **Go and Wails** for Windows and macOS: DMG and NSIS installers, auto-launch on boot, single-instance locking, and native attention behaviour on both platforms.
 - **[Altura](https://altura.pencilme.app)** — AR mountain finder that names peaks on the horizon through your camera. Built and shipped solo, live on Google Play.
 - **[Pencil Me](https://pencilme.app)** — booking app for service businesses. Also solo.
